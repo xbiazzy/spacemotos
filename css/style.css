@@ -44,6 +44,8 @@ p { margin: 0 0 1rem; }
 .marca-nome, .rodape-marca { font-family: var(--display); font-weight: 900; font-style: italic; font-size: 1.6rem; letter-spacing: -.01em; color: #fff; }
 .marca-nome em, .rodape-marca em { font-style: italic; color: var(--azul-claro); }
 .marca small { font-family: var(--cond); font-weight: 600; color: var(--cinza); font-size: .78rem; letter-spacing: .04em; margin-top: .2rem; }
+.marca-logo { display: block; height: 56px; width: auto; margin-left: 1rem; }
+.rodape-marca img { display: block; width: 200px; height: auto; margin-bottom: .6rem; }
 
 .menu { display: flex; gap: .2rem; }
 .menu a { font-family: var(--cond); font-weight: 600; font-size: 1.02rem; text-decoration: none; color: var(--cinza); padding: .55rem .7rem; border-radius: var(--raio); display: flex; align-items: center; gap: .4rem; transition: color .2s, background .2s; }
@@ -452,6 +454,7 @@ figcaption { font-family: var(--cond); font-weight: 600; color: var(--cinza); fo
   .cambio-marchas li { font-size: .95rem; }
   .pedido { padding: 1.4rem; }
   .marca-nome { font-size: 1.35rem; }
+  .marca-logo { height: 37px; margin-left: 2.3rem; }
   .painel { width: 48px; height: 46px; }
 }
 
