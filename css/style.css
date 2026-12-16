@@ -88,6 +88,7 @@ p { margin: 0 0 1rem; }
 @keyframes pulso { 70% { box-shadow: 0 0 0 9px rgba(92, 240, 138, 0); } 100% { box-shadow: 0 0 0 0 rgba(92, 240, 138, 0); } }
 .hero h1 { font-family: var(--display); font-weight: 900; font-style: italic; font-size: clamp(2.4rem, 5.6vw, 4.4rem); letter-spacing: -.02em; line-height: 1; margin-bottom: 1.3rem; }
 .hero h1 .destaque { color: transparent; background: linear-gradient(100deg, #7d98ff 0%, #2348d8 45%, #ff7a1a 100%); background-size: 220% 100%; -webkit-background-clip: text; background-clip: text; animation: brilho-tinta 6s ease-in-out infinite alternate; }
+.hero h1 .ponto { color: #f4f6ff; -webkit-text-fill-color: #f4f6ff; }
 @keyframes brilho-tinta { from { background-position: 0% 0; } to { background-position: 100% 0; } }
 .hero-sub { color: #d5daea; font-size: 1.15rem; max-width: 34rem; margin-bottom: 1.8rem; }
 .hero-acoes { display: flex; flex-wrap: wrap; gap: .8rem; margin-bottom: 1.6rem; }
@@ -251,15 +252,16 @@ figcaption { font-family: var(--cond); font-weight: 600; color: var(--cinza); fo
 @keyframes fumaca { 0% { opacity: .7; transform: translateX(0) scale(.6); } 100% { opacity: 0; transform: translateX(-10px) scale(1.6); } }
 
 .titulo-anima .p { display: inline-block; }
+.h1-local { display: block; font-family: "Saira Condensed", sans-serif; font-style: normal; font-weight: 700; font-size: .95rem; letter-spacing: .16em; text-transform: uppercase; color: #8fa6ff; margin-bottom: .6rem; }
 .js .titulo-anima .p { opacity: 0; transform: translateY(.5em) skewX(-8deg); animation: sobe .7s cubic-bezier(.2, .8, .2, 1) forwards; }
-.js .titulo-anima .p:nth-child(1) { animation-delay: .05s; }
-.js .titulo-anima .p:nth-child(2) { animation-delay: .12s; }
-.js .titulo-anima .p:nth-child(3) { animation-delay: .19s; }
-.js .titulo-anima .p:nth-child(4) { animation-delay: .26s; }
-.js .titulo-anima .p:nth-child(5) { animation-delay: .33s; }
-.js .titulo-anima .p:nth-child(6) { animation-delay: .4s; }
-.js .titulo-anima .p:nth-child(7) { animation: sobe .7s cubic-bezier(.2, .8, .2, 1) .55s forwards, brilho-tinta 6s ease-in-out 1.3s infinite alternate; }
-.js .titulo-anima .p:nth-child(8) { animation: sobe .7s cubic-bezier(.2, .8, .2, 1) .65s forwards, brilho-tinta 6s ease-in-out 1.3s infinite alternate; }
+.js .titulo-anima .p:nth-of-type(1) { animation-delay: .05s; }
+.js .titulo-anima .p:nth-of-type(2) { animation-delay: .12s; }
+.js .titulo-anima .p:nth-of-type(3) { animation-delay: .19s; }
+.js .titulo-anima .p:nth-of-type(4) { animation-delay: .26s; }
+.js .titulo-anima .p:nth-of-type(5) { animation-delay: .33s; }
+.js .titulo-anima .p:nth-of-type(6) { animation-delay: .4s; }
+.js .titulo-anima .p:nth-of-type(7) { animation: sobe .7s cubic-bezier(.2, .8, .2, 1) .55s forwards, brilho-tinta 6s ease-in-out 1.3s infinite alternate; }
+.js .titulo-anima .p:nth-of-type(8) { animation: sobe .7s cubic-bezier(.2, .8, .2, 1) .65s forwards, brilho-tinta 6s ease-in-out 1.3s infinite alternate; }
 @keyframes sobe { to { opacity: 1; transform: none; } }
 .js .hero-sub, .js .hero-acoes, .js .nota, .js .status { animation: aparece .8s ease .8s both; }
 .js .hero-acoes { animation-delay: .95s; }
